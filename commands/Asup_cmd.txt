@@ -1,0 +1,1 @@
+autosupport invoke -node * -type all -message "invoke.all" ; exit ; 

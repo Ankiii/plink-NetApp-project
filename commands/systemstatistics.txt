@@ -1,0 +1,1 @@
+ro 0 ; run -node * -command "sysstat -c 10 -x 3" ; exit ; 
